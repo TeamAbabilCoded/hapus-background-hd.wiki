@@ -1,0 +1,1 @@
+Dibuat oleh [@karfeedd](https://www.instagram.com/karfeedd) · ☕ [Traktir kopi di Saweria](https://saweria.co/kardebleach) · [Download versi terbaru](https://github.com/TeamAbabilCoded/hapus-background-hd/releases/latest)
